@@ -17,7 +17,7 @@ class AO3Bridge extends BridgeAbstract
             ],
             'range' => [
                 'name' => 'Chapter Content',
-                'title' => 'Chapter(s) to include in each work\'s feed entry',
+                'title' => "Chapter(s) to include in each work's feed entry",
                 'defaultValue' => null,
                 'type' => 'list',
                 'values' => [
@@ -102,11 +102,7 @@ class AO3Bridge extends BridgeAbstract
             }
         }
 
-        if ($lastException) {
-            throw $lastException;
-        }
-
-        throw new \Exception('Failed to fetch URL');
+        throw $lastException;
     }
 
     public function collectData(): void

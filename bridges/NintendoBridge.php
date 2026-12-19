@@ -279,7 +279,7 @@ class NintendoBridge extends XPathAbstract
         'tlozss' => [
             'de' => 'eröffentlicht am ',
             'es' => 'isponible desde el ',
-            'it' => 'ubblicata l\'',
+            'it' => "ubblicata l'",
             'nl' => 'itgebracht op ',
             'pt' => 'ançada a ',
             'en' => 'eleased ',
@@ -458,7 +458,7 @@ class NintendoBridge extends XPathAbstract
     ];
 
     private string $lastId = '';
-    private ?string $currentCategory = '';
+    private string $currentCategory = '';
 
     private function getCurrentCategory(): string
     {
